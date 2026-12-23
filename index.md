@@ -32,7 +32,7 @@ My research is driven by a broad interest in the <strong>science of AI</strong>:
       <img src="{{ '/assets/img/research/width-depth-commutativity-web.png' | relative_url }}?v=20261009-2" alt="Three width and depth scaling regimes converging to the same trained network output">
     </a>
     <div class="research-copy">
-      <span class="research-eyebrow">Neural network scaling · arXiv preprint</span>
+      <span class="research-eyebrow">Neural network scaling · ICLR 2027</span>
       <h3><a href="https://arxiv.org/abs/2610.30729">Width and Depth Limits Commute during Training in Linear Residual Networks</a></h3>
       <p>Shows that linear residual networks converge to the same limit during training, regardless of how width and depth jointly grow to infinity.</p>
       <p class="research-authors"><strong>Ruijia Zhang</strong>, Soufiane Hayou</p>
@@ -85,8 +85,8 @@ My research is driven by a broad interest in the <strong>science of AI</strong>:
 <div class="publication-scroll" role="region" aria-label="Full publication list" tabindex="0">
 <ol class="publication-list">
   <li>
-    <span class="pub-year">2026</span>
-    <span class="pub-entry"><a href="https://arxiv.org/abs/2610.30729">Width and Depth Limits Commute during Training in Linear Residual Networks</a><span class="pub-venue">arXiv:2610.30729 · Submitted to ICLR 2027</span><span class="pub-authors"><strong>Ruijia Zhang</strong>, Soufiane Hayou</span></span>
+    <span class="pub-year">2027</span>
+    <span class="pub-entry"><a href="https://arxiv.org/abs/2610.30729">Width and Depth Limits Commute during Training in Linear Residual Networks</a><span class="pub-venue">ICLR 2027</span><span class="pub-authors"><strong>Ruijia Zhang</strong>, Soufiane Hayou</span></span>
   </li>
   <li>
     <span class="pub-year">2026</span>
